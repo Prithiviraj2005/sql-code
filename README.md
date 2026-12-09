@@ -1,1 +1,1 @@
-# sql-code
+# SQL-Coding-Solutions
